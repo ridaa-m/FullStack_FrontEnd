@@ -491,3 +491,9 @@ body {
   border-radius: 8px;
   margin-bottom: 12px;
 }
+
+.out-of-stock {
+  background-color: #dc2626 !important;
+  color: white;
+  cursor: not-allowed;
+}
