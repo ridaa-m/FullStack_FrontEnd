@@ -440,3 +440,54 @@ body {
 .lesson-card button:hover {
   background-color: #15803d;
 }
+
+.checkout-form {
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.checkout-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.error-message {
+  color: #ffb4b4;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.checkout-form button {
+  width: 100%;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-section input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.lesson-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
